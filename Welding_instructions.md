@@ -1,6 +1,3 @@
-# Welding insructions
-
-
    **What is a datalogger
   Inside the black-box: Functions of a wind logger** 
 

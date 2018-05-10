@@ -1,3 +1,13 @@
 ## Welcome to the windlogger_digital wiki!
 
 Here is the wiki page for the digital board v1.1.1
+
+## Welding instructions
+The instructions o weld the board are [Here](Welding_instructions.md).
+
+## Burn the bootloader
+If you need to burn the bootloader, instructions are [HERE](Burn_the_bootloader.md).
+
+# Bibliography
+
+The project bibliography is availlable [HERE](Bibliography.md).

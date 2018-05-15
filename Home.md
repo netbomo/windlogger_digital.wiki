@@ -15,7 +15,7 @@ Here is the wiki page for the digital board v1.1.1
 
 ### USB Interface
 
-### Micro controler
+### Micro-controller
 
 ### outputs
 
@@ -28,4 +28,4 @@ If you need to burn the bootloader, instructions are [HERE](https://github.com/n
 
 ## Bibliography
 
-The project bibliography is availlable [HERE](https://github.com/netbomo/windlogger_digital/wiki/Bibliography).
+The project bibliography is available [HERE](https://github.com/netbomo/windlogger_digital/wiki/Bibliography).

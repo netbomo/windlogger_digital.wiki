@@ -8,6 +8,6 @@ The instructions o weld the board are [HERE](https://github.com/netbomo/windlogg
 ## Burn the bootloader
 If you need to burn the bootloader, instructions are [HERE](https://github.com/netbomo/windlogger_digital/wiki/Burn_the_bootloader).
 
-# Bibliography
+## Bibliography
 
 The project bibliography is availlable [HERE](https://github.com/netbomo/windlogger_digital/wiki/Bibliography).

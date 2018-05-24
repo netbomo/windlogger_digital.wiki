@@ -1,10 +1,8 @@
-   **What is a datalogger
-  Inside the black-box: Functions of a wind logger** 
+## The digital board
 
-## **The digital board**
+### global
 
-
-## **Block Digital 1 - Datalogger Feeder**
+### Power supply
 
 The feeder is responsible for providing energy to the components of the data logger. The architecture chosen for this data logger is illustrated in the figure below:  
 ![enter image description here](https://lh3.googleusercontent.com/IEJRo6kj6-iHpJTeFNZvExtw1wAZDk8CMjgDJnK6cTffRYCYLjF66M_ggfa8L2feTU1lD9TPMiw=s0 "The architecture of the feeder")
@@ -61,7 +59,7 @@ The component map below shows where the components of the feeder are placed on t
  
   Notes: 
 
-## **Block 2 - USB Interface**
+### USB Interface
 
  The USB interface allows the user to upload his or her code into the Windlogger. The Windlogger can, thus, be either fed by the USB or the input DC voltage. This block contains the circuit that automatically chooses which energy source will power the microcontroller. By default it is the USB that will power the Windlogger. Once connected to a DC voltage source, the auto switch will automatically switch the power supply.  The Auto-Switch architecture is shown in the ﬁgure below.
  
@@ -101,7 +99,7 @@ Follow the steps below to test the USB block
 
 Notes:
 
-## **Block 3 - Microcontroller connectors and Arduino**
+### Micro-controller
 
  The microcontroller is the brain of the Windlogger.
 
@@ -131,3 +129,83 @@ The components relative to this block are shown in the ﬁgur below.
  Follow the steps below to test the microcontroller block: 
  1. Connect the USB port to a computer
  2. Validate that the LED is blinking and that you can have access to the microcontroller. 
+
+
+### Outputs
+
+#### Uart
+
+Blablabla
+
+*schematic*
+
+explications
+
+#### Components
+
+*table*
+
+#### On the board
+*picture*
+
+#### Assembly procedure
+
+#### Testing procedure
+
+#### SD card
+
+Blablabla
+
+*schematic*
+
+explications
+
+#### Components
+
+*table*
+
+#### On the board
+*picture*
+
+#### Assembly procedure
+
+#### Testing procedure
+
+#### Wifi
+
+Blablabla
+
+*schematic*
+
+explications
+
+#### Components
+
+*table*
+
+#### On the board
+*picture*
+
+#### Assembly procedure
+
+#### Testing procedure
+
+#### GPRS
+
+Blablabla
+
+*schematic*
+
+explications
+
+#### Components
+
+*table*
+
+#### On the board
+*picture*
+
+#### Assembly procedure
+
+#### Testing procedure
+

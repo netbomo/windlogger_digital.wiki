@@ -33,11 +33,11 @@ The component map below shows where the components of the feeder are placed on t
   
  **Be careful  with the orientation of the polarized capacitors (C14 and C15)!** C14 and C15 are big capacitors that must be folded to the side during assembly. The white part of the footprint denotes where to solder the negative pin of the capacitor. When soldering the diodes, be careful with the orientation of the cathodes. The inductor does not have a speciﬁc orientation. 
  
- 4. **Solder the MCP1700**- This component should be soldered and ﬂatenned aginst the board as shown in ﬁgure 4.  
+ 4. **Solder the MCP1700**- This component should be soldered and ﬂatenned against the board as shown in ﬁgure 4.  
  ![enter image description here](https://lh3.googleusercontent.com/SjnA_W1ZsbhbjEISsOzhOUJFotnv6LV3QFvPGBFrIoGq0V62yUR1TxnhfllQfL_zb_B-f7xW2hA=s0 "Figure 4: The 3V regulator with the MCP1700 in its center") 
  Figure 4: The 3V regulator with the MCP1700 in its center  
 
-**IMPORTANT DETAIL:** The MCP1700 shown in ﬁgure 4 had problems during soldering. In the V1.1.1 of the PCB you can solder the MCP1700 and fold it so its ﬂat part touches the board.  
+**IMPORTANT DETAIL:** The MCP1700 shown in ﬁgure 4 had problems during soldering. From V2.1.0 you don't need to twist the leads.
 
  5. **Solder the rest of the 3V regulator**- Solder the remaining components of the 3V regulator.
  6. **Solder the test pins**- The feeder has 4 test pins denoted “Vin PWR”, “+5V PWR”, “+3V PWR”, “GND PWR” and “GND”, which can be seen on the right hand side of ﬁgure 3. They must be soldered for testing the feeder.
